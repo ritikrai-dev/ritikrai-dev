@@ -32,7 +32,7 @@
 
 <a href="mailto:cs.ritikrai@gmail.com"><img src="profile/cards/link-1.svg" width="30%" alt="Email"></a>
 <a href="https://linkedin.com/in/ritikrai-dev"><img src="profile/cards/link-2.svg" width="30%" alt="LinkedIn"></a>
-<a href="https://ritikrai-dev.github.io/portfolio/"><img src="profile/cards/link-3.svg" width="30%" alt="Portfolio"></a>
+<a href="https://ritikrai-dev.github.io/portfolio/"><img src="profile/cards/link-7.svg" width="30%" alt="Portfolio"></a>
 
 <img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by">
 
