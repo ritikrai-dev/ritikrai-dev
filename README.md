@@ -21,13 +21,6 @@
 
 <img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements">
 
-<!-- <img src="profile/cards/section-cp.svg" width="100%" alt="Competitive Programming">
-
-<a href="https://leetcode.com/u/ritikrai-dev/"><img src="profile/cards/cp-1.svg" width="24%" alt="LeetCode"></a>
-<a href="https://www.codechef.com/users/ritikrai-dev"><img src="profile/cards/cp-2.svg" width="24%" alt="CodeChef"></a>
-<a href="https://www.geeksforgeeks.org/user/ritikrai-dev/"><img src="profile/cards/cp-3.svg" width="24%" alt="GeeksforGeeks"></a>
-<a href="https://www.hackerrank.com/profile/ritikrai-dev"><img src="profile/cards/cp-4.svg" width="24%" alt="HackerRank"></a> -->
-
 <img src="profile/cards/section-projects.svg" width="100%" alt="Featured Projects">
 
 <a href="https://github.com/ritikrai-dev/ExpenseX"><img src="profile/cards/project-1.svg" width="49%" alt="ExpenseX"></a>
@@ -37,13 +30,9 @@
 
 <img src="profile/cards/section-connect.svg" width="100%" alt="Let&#x27;s Connect">
 
-<a href="mailto:cs.ritikrai@gmail.com"><img src="profile/cards/link-1.svg" width="13.4%" alt="Email"></a>
-<a href="https://linkedin.com/in/ritikrai-dev"><img src="profile/cards/link-2.svg" width="13.4%" alt="LinkedIn"></a>
-<!-- <a href="https://leetcode.com/u/ritikrai-dev/"><img src="profile/cards/link-3.svg" width="13.4%" alt="LeetCode"></a>
-<a href="https://www.codechef.com/users/ritikrai-dev"><img src="profile/cards/link-4.svg" width="13.4%" alt="CodeChef"></a>
-<a href="https://www.geeksforgeeks.org/user/ritikrai-dev/"><img src="profile/cards/link-5.svg" width="13.4%" alt="GeeksforGeeks"></a>
-<a href="https://www.hackerrank.com/profile/ritikrai-dev"><img src="profile/cards/link-6.svg" width="13.4%" alt="HackerRank"></a> -->
-<a href="https://ritikrai-dev.github.io/portfolio/"><img src="profile/cards/link-7.svg" width="13.4%" alt="Portfolio"></a>
+<a href="mailto:cs.ritikrai@gmail.com"><img src="profile/cards/link-1.svg" width="30%" alt="Email"></a>
+<a href="https://linkedin.com/in/ritikrai-dev"><img src="profile/cards/link-2.svg" width="30%" alt="LinkedIn"></a>
+<a href="https://ritikrai-dev.github.io/portfolio/"><img src="profile/cards/link-3.svg" width="30%" alt="Portfolio"></a>
 
 <img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by">
 
