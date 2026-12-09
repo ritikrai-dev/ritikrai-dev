@@ -1,161 +1,50 @@
-# Hi 👋, I'm Ritik Rai
+<div align="center">
 
-### 🚀 Software Developer | Full Stack MERN Developer | React.js Enthusiast | Open Source Contributor
+<img src="profile/cards/header.svg" width="100%" alt="Ritik Rai — profile header">
 
-<p align="center">
-Building scalable full-stack web applications with modern JavaScript technologies. Passionate about creating impactful products, solving real-world problems, and continuously improving through hands-on development.
-</p>
+<img src="https://komarev.com/ghpvc/?username=ritikrai-dev&label=PROFILE+VIEWS&color=FF8A3D&style=flat-square&labelColor=0F1012" alt="profile views">
 
----
+<img src="profile/cards/about.svg" width="100%" alt="About me, as a chat">
 
-## 👨‍💻 About Me
+<img src="profile/cards/tech.svg" width="100%" alt="Tech stack">
 
-- 🎓 B.Sc. Computer Science Student (Mumbai University)
-- 💼 Full Stack Developer specializing in the MERN Stack
-- 🌱 Currently learning System Design, Advanced Backend Development & Cloud Deployment
-- 🔐 Experienced in Authentication, Authorization, REST APIs & Database Design
-- 🚀 Project-driven learner who enjoys building production-ready applications
-- 💡 Passionate about clean architecture, scalable code, and performance optimization
-- 🎯 Seeking Software Developer, Full Stack Developer, or React Developer Internship/Job opportunities
+<img src="profile/cards/stats.svg" width="49%" alt="GitHub stats">
+<img src="profile/cards/langs.svg" width="49%" alt="Most used languages">
 
----
+<img src="profile/cards/streak.svg" width="100%" alt="Contribution streak">
 
-## 🛠 Tech Stack
+<img src="profile/cards/tetris.svg" width="100%" alt="Contribution Tetris">
 
-### 💻 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+<img src="profile/cards/activity.svg" width="100%" alt="Contribution activity, last 60 days">
 
-### 🎨 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
+<img src="profile/cards/trophies.svg" width="100%" alt="Trophy cabinet">
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+<img src="profile/cards/achievements.svg" width="100%" alt="GitHub achievements">
 
-### 🗄 Database
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<!-- <img src="profile/cards/section-cp.svg" width="100%" alt="Competitive Programming">
 
-### 🛠 Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+<a href="https://leetcode.com/u/ritikrai-dev/"><img src="profile/cards/cp-1.svg" width="24%" alt="LeetCode"></a>
+<a href="https://www.codechef.com/users/ritikrai-dev"><img src="profile/cards/cp-2.svg" width="24%" alt="CodeChef"></a>
+<a href="https://www.geeksforgeeks.org/user/ritikrai-dev/"><img src="profile/cards/cp-3.svg" width="24%" alt="GeeksforGeeks"></a>
+<a href="https://www.hackerrank.com/profile/ritikrai-dev"><img src="profile/cards/cp-4.svg" width="24%" alt="HackerRank"></a> -->
 
----
+<img src="profile/cards/section-projects.svg" width="100%" alt="Featured Projects">
 
-# 🚀 Featured Projects
+<a href="https://github.com/ritikrai-dev/ExpenseX"><img src="profile/cards/project-1.svg" width="49%" alt="ExpenseX"></a>
+<a href="https://github.com/ritikrai-dev/Recipe-Master"><img src="profile/cards/project-2.svg" width="49%" alt="Recipe-Master"></a>
+<a href="https://github.com/ritikrai-dev/Notes-App"><img src="profile/cards/project-3.svg" width="49%" alt="Notes-App"></a>
+<a href="https://github.com/ritikrai-dev/Hangman-Game"><img src="profile/cards/project-4.svg" width="49%" alt="Hangman-Game"></a>
 
-## 💰 ExpenseX – Smart Personal Finance Manager
+<img src="profile/cards/section-connect.svg" width="100%" alt="Let&#x27;s Connect">
 
-A production-ready Full Stack MERN application that helps users manage personal finances with intelligent insights.
+<a href="mailto:cs.ritikrai@gmail.com"><img src="profile/cards/link-1.svg" width="13.4%" alt="Email"></a>
+<a href="https://linkedin.com/in/ritikrai-dev"><img src="profile/cards/link-2.svg" width="13.4%" alt="LinkedIn"></a>
+<!-- <a href="https://leetcode.com/u/ritikrai-dev/"><img src="profile/cards/link-3.svg" width="13.4%" alt="LeetCode"></a>
+<a href="https://www.codechef.com/users/ritikrai-dev"><img src="profile/cards/link-4.svg" width="13.4%" alt="CodeChef"></a>
+<a href="https://www.geeksforgeeks.org/user/ritikrai-dev/"><img src="profile/cards/link-5.svg" width="13.4%" alt="GeeksforGeeks"></a>
+<a href="https://www.hackerrank.com/profile/ritikrai-dev"><img src="profile/cards/link-6.svg" width="13.4%" alt="HackerRank"></a> -->
+<a href="https://ritikrai-dev.github.io/portfolio/"><img src="profile/cards/link-7.svg" width="13.4%" alt="Portfolio"></a>
 
-### ✨ Features
+<img src="profile/cards/footer.svg" width="100%" alt="Thanks for stopping by">
 
-- 🔐 JWT Authentication & Authorization
-- 💸 Income & Expense Management
-- 📊 Interactive Dashboard & Analytics
-- 📈 AI-Powered Financial Insights
-- 📂 Export Reports (PDF, Excel & JSON)
-- 📱 Fully Responsive Design
-- ⚡ Optimized REST APIs
-- 📉 Charts & Data Visualization
-
-### 🛠 Tech Stack
-
-React.js • Node.js • Express.js • MongoDB • JWT • Tailwind CSS
-
----
-
-## 🍽 Recipe Master
-
-AI-powered recipe discovery application built with React.
-
----
-
-## 📝 Notes App
-
-Responsive React Notes application with search and CRUD functionality.
-
----
-
-## 🎮 Hangman Game
-
-Interactive React-based word guessing game.
-
----
-
-# 🏆 Achievements
-
-- 🌟 GirlScript Summer of Code (GSSoC) 2026 Contributor
-- 💼 Completed Full Stack Development Virtual Internship at DecodeLabs
-- 🚀 Built multiple Full Stack MERN projects
-- 📚 Consistently solving DSA problems and improving problem-solving skills
-
----
-
-# 📚 Currently Learning
-
-- Advanced MERN Development
-- System Design
-- Data Structures & Algorithms
-- Backend Architecture
-- Performance Optimization
-
----
-
-# 📊 GitHub Stats
-
-<p align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=ritikrai-dev&show_icons=true&theme=tokyonight" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ritikrai-dev&layout=compact&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ritikrai-dev&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ritikrai-dev&theme=tokyonight&margin-w=10&margin-h=10&no-frame=true" />
-</p>
-
----
-
-# 🎯 Current Focus
-
-- ⚛️ Full Stack MERN Development
-- ⚡ React.js
-- 🟢 Node.js & Express.js
-- 🔐 Authentication & Security
-- 🌐 REST API Development
-- 🧠 Data Structures & Algorithms
-- 🏗️ System Design
-
----
-
-# 📈 GitHub Activity Graph
-
-[![Ritik's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=ritikrai-dev&theme=tokyo-night)](https://github.com/ritikrai-dev)
-
----
-
-# 🤝 Connect With Me
-
-- 📧 **Email:** cs.ritikrai@gmail.com
-- 💼 **LinkedIn:** https://linkedin.com/in/ritikrai-dev
-- 🌐 **Portfolio:** https://ritikrai-dev.github.io/portfolio/
-- 🐙 **GitHub:** https://github.com/ritikrai-dev
-
----
-
-# 💭 Quote
-
-> **"Great software is built through consistency, curiosity, and continuous improvement."**
-
-⭐ **If you like my work, consider giving my repositories a star!**
+</div>
